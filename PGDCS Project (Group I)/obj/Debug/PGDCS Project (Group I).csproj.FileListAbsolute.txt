@@ -1,0 +1,33 @@
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).exe.config
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).exe
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).pdb
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).csprojResolveAssemblyReference.cache
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmlogin.resources
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.Properties.Resources.resources
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).csproj.GenerateResource.Cache
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).exe
+c:\users\asus\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).pdb
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).exe.config
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).exe
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).pdb
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).exe
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).pdb
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).csprojResolveAssemblyReference.cache
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmlogin.resources
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.Properties.Resources.resources
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2012\Projects\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).csproj.GenerateResource.Cache
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).exe.config
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).exe
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\bin\Debug\PGDCS Project (Group I).pdb
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmdealer.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmphonelist.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmlogin.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmdashboard.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmsearch.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmstaffdashboard.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.frmstaffphonelist.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS_Project__Group_I_.Properties.Resources.resources
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).csproj.GenerateResource.Cache
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).exe
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).pdb
+D:\PGDCS Project (Group I)\PGDCS Project (Group I)\obj\Debug\PGDCS Project (Group I).csprojResolveAssemblyReference.cache
